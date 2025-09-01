@@ -11,6 +11,7 @@ function Sidebar() {
         <li><Link to="/servicemen" className="block hover:text-blue-500">👨 Servicemen</Link></li>
         <li><Link to="/reports" className="block hover:text-blue-500">📑 Reports</Link></li>
         <li><Link to="/settings" className="block hover:text-blue-500">⚙️ Settings</Link></li>
+        <li><Link to="/manageuser" className="block hover:text-blue-500">👨 Manage User</Link></li>
       </ul>
     </div>
   );

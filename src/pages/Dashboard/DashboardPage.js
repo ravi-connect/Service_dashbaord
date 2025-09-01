@@ -2,6 +2,7 @@ import React from "react";
 import StatsCard from "../../component/StatsCard/StatCard.js";
 import TaskCard from  "../../component/TaskCard/TaskCard.js";
 import FormInput from "../../component/FormInput/FormInput.js";
+import NewTaskForm from "../../component/NewTask/NewTaskForm.js";
 
 function DashboardPage() {
   return (
@@ -36,18 +37,9 @@ function DashboardPage() {
         </div>
 
         {/* New Task Form */}
-        <div className="w-1/3 bg-white shadow-md p-4 rounded-md">
-          <h2 className="text-lg font-bold mb-4">New Task</h2>
-          <FormInput label="Customer Name" />
-          <FormInput label="Service Type" />
-          <FormInput label="Address" />
-          <FormInput label="Assign To" />
-          <FormInput label="Due Date" type="date" />
-          <FormInput label="Notes" />
-          <button className="bg-gray-500 text-white px-4 py-2 rounded w-full">
-            Submit
-          </button>
-        </div>
+        
+          <NewTaskForm/>
+        
       </div>
     </div>
   );
